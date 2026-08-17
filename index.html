@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Special for Nazira</title>
+  
+  <!-- Google Fonts: Playfair Display, Great Vibes, & Quicksand -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="ajeng.css">
+</head>
+<body>
+
+  <!-- Container Animasi Hati Terbang -->
+  <div id="heartsContainer"></div>
+
+  <!-- PAGE 1: SELAMAT DATANG & INPUT NAMA -->
+  <div id="page1" class="page active">
+    <h1>Selamat Datang! ❤️</h1>
+    <p>Silakan masukkan nama kamu untuk melanjutkan:</p>
+    <input type="text" id="nameInput" placeholder="Masukkan nama lengkap..." autocomplete="off">
+    <div id="errorMsg" class="error-msg">anda bukan orang yag pembuat ini inginkan</div>
+    <button onclick="checkName()">Lanjutkan</button>
+  </div>
+
+  <!-- PAGE 2: SURAT RAHASIA -->
+  <div id="page2" class="page">
+    <h2>Ada Surat Untukmu! ✉️</h2>
+    <div id="envelopeIcon" class="envelope" onclick="openLetter()">💌</div>
+    
+    <div id="letterContent" class="letter-content">
+      <p>
+        hai sayang akuu tau ini kamuu karna yang tau password di awal cuma kamuu,gaa aku kasih tauu ke orang lainn,lanjut ke halaman berikutnyaa ya sayangg.... inii cumaa ungkapan selamat datang hihi
+      </p>
+      <div class="signature">salam hangat rasya</div>
+      <button onclick="nextPage(3)">Lanjut</button>
+    </div>
+  </div>
+
+  <!-- PAGE 3: PESAN & GIF 1 -->
+  <div id="page3" class="page">
+    <div class="gif-container">
+      <!-- Ganti src dengan link GIF milikmu -->
+      <img id="gifPage3" src="hai.gif" alt="GIF Halaman 3">
+    </div>
+    <p class="custom-text">
+      <!-- Masukkan kata-kata milikmu di sini -->
+      Haiii sayanggg,makasiii udaa baca curhatan akuu tadiii yaaa,makasii banyakk udaa mauu responn,akuuu sukaa sama respon kamuu sayangg,lopyuuu pokoknyaaa,akuu baruu pertama kalii ceritain hal kaya gituu ama ceweee,baruu amaa kamuu ajaa,makasii yaaa jujuurr akuu bener bener seneng bangett,dan sekarangg akuu jugaaa udaaa lebih legaa karnaa udaa akuu ungkapinn,makasii banyak banyakk pokoknyaaa,oyaa setelah kamuu bacaa curhatan akuu dan bacaa inii,akuu ada games buat kamuu,klik lanjut yaa sayangg di bawahh inii.
+    </p>
+    <button onclick="nextPage(4)">Lanjutkan</button>
+  </div>
+
+  <!-- PAGE 4: GAME MEMECAHKAN BALON -->
+  <div id="page4" class="page">
+    <h2>Pecahkan 10 Balon! 🎈</h2>
+    <div class="score-board">Skor: <span id="score">0</span> / 10</div>
+    
+    <div id="gameContainer" class="game-container"></div>
+
+    <div id="gameSuccess" style="display: none;">
+      <h2>yeyy!! 🎉</h2>
+      <div class="gif-container">
+        <!-- Ganti src dengan link GIF setelah game selesai -->
+        <img id="gifPage4" src="kiss.gif" alt="GIF Kemenangan">
+      </div>
+      <button onclick="nextPage(5)">Lanjutkan</button>
+    </div>
+  </div>
+
+  <!-- PAGE 5: PESAN AKHIR & GIF 2 -->
+  <div id="page5" class="page">
+    <div class="gif-container">
+      <!-- Ganti src dengan link GIF halaman terakhir milikmu -->
+      <img id="gifPage5" src="cat.gif" alt="GIF Halaman 5">
+    </div>
+    <p class="custom-text">
+      <!-- Masukkan kata-kata penutup milikmu di sini -->
+      udaaa segitu ajaa si dari akuu,makasiii yaa udaa mauu buka inii dan mauu nyelesain page 1 per 1,akuuu kirim inii buat tandaa makasii akuu karnaa kamuu udaa mauu jadi pendengar yang baikk dan respon yang sangat baikk sekaliii. Aku sayang kamu selalu, Nazira! 💕
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
